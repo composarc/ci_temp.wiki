@@ -16,8 +16,10 @@ https://barionleg.github.io/colorbrewerY/Clock/temphica.html
 
 <img width="936" height="214" alt="image" src="https://github.com/user-attachments/assets/b6a2e9c1-3172-4404-9551-183b8af0cbfd" />
 
-<img width="378" height="767" alt="image" src="https://github.com/user-attachments/assets/1b5ab59d-c5e9-46d8-b606-e061f5bab724" />
+[barionleg/Atom-d3e](https://github.com/barionleg/Atom-d3e/wiki)
 
+[<img width="378" height="767" alt="image" src="https://github.com/user-attachments/assets/1b5ab59d-c5e9-46d8-b606-e061f5bab724" />
+](https://github.com/barionleg/Atom-d3e/wiki)
 
 https://composarc.github.io/ci_temp/app.html
 
